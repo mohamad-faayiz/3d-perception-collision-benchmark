@@ -1,0 +1,61 @@
+263 train / 37 test views; 18,600 SfM init points
+/home/faayiz/miniforge3/envs/rob498/lib/python3.11/site-packages/torch/utils/cpp_extension.py:1964: UserWarning: TORCH_CUDA_ARCH_LIST is not set, all archs for visible cards are included for compilation. 
+If this is not desired, please set os.environ['TORCH_CUDA_ARCH_LIST'].
+  warnings.warn(
+  step      0  loss 0.3357  train-view PSNR  8.05  gaussians 18,600  1s
+  step   1000  loss 0.0693  train-view PSNR 21.00  gaussians 56,930  13s
+  step   2000  loss 0.0239  train-view PSNR 30.82  gaussians 297,799  25s
+  step   3000  loss 0.0618  train-view PSNR 22.98  gaussians 509,409  45s
+  step   4000  loss 0.0389  train-view PSNR 27.57  gaussians 698,850  66s
+  step   5000  loss 0.0459  train-view PSNR 24.99  gaussians 850,645  89s
+  step   6000  loss 0.1123  train-view PSNR 15.96  gaussians 970,134  115s
+  step   7000  loss 0.1591  train-view PSNR 14.09  gaussians 1,071,720  144s
+  step   8000  loss 0.0264  train-view PSNR 25.32  gaussians 1,158,155  175s
+  step   9000  loss 0.0621  train-view PSNR 18.90  gaussians 1,236,113  205s
+  step  10000  loss 0.0478  train-view PSNR 22.09  gaussians 1,311,762  239s
+  step  11000  loss 0.0306  train-view PSNR 27.09  gaussians 1,383,331  274s
+  step  12000  loss 0.0262  train-view PSNR 28.12  gaussians 1,455,356  306s
+  step  13000  loss 0.0238  train-view PSNR 26.44  gaussians 1,520,956  344s
+  step  14000  loss 0.0687  train-view PSNR 20.25  gaussians 1,575,349  379s
+  step  15000  loss 0.0132  train-view PSNR 34.88  gaussians 1,625,090  418s
+  step  16000  loss 0.0147  train-view PSNR 34.80  gaussians 1,625,090  451s
+  step  17000  loss 0.0232  train-view PSNR 28.08  gaussians 1,625,090  488s
+  step  18000  loss 0.0179  train-view PSNR 30.19  gaussians 1,625,090  522s
+  step  19000  loss 0.0296  train-view PSNR 29.01  gaussians 1,625,090  555s
+  step  20000  loss 0.0332  train-view PSNR 27.59  gaussians 1,625,090  592s
+  step  21000  loss 0.0238  train-view PSNR 30.35  gaussians 1,625,090  627s
+  step  22000  loss 0.0211  train-view PSNR 29.97  gaussians 1,625,090  661s
+  step  23000  loss 0.0080  train-view PSNR 36.37  gaussians 1,625,090  698s
+  step  24000  loss 0.0391  train-view PSNR 21.51  gaussians 1,625,090  731s
+  step  25000  loss 0.0164  train-view PSNR 33.27  gaussians 1,625,090  769s
+  step  26000  loss 0.0287  train-view PSNR 23.91  gaussians 1,625,090  804s
+  step  27000  loss 0.0321  train-view PSNR 28.82  gaussians 1,625,090  837s
+  step  28000  loss 0.0185  train-view PSNR 32.54  gaussians 1,625,090  872s
+  step  29000  loss 0.0118  train-view PSNR 35.30  gaussians 1,625,090  907s
+  step  29999  loss 0.0307  train-view PSNR 28.63  gaussians 1,625,090  942s
+/home/faayiz/miniforge3/envs/rob498/lib/python3.11/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/faayiz/miniforge3/envs/rob498/lib/python3.11/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/home/faayiz/miniforge3/envs/rob498/lib/python3.11/site-packages/lpips/lpips.py:107: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.load_state_dict(torch.load(model_path, map_location='cpu'), strict=False)
+{
+ "psnr": 18.314648355284742,
+ "ssim": 0.8719174620267507,
+ "lpips_vgg": 0.4338104910141713,
+ "n_test_views": 37,
+ "eval_resolution": [
+  960,
+  720
+ ],
+ "n_gaussians": 1625090,
+ "memory_mb": 365.75435638427734,
+ "fit_time_s": 942.2223160266876,
+ "peak_gpu_mb": 3336.14892578125,
+ "iterations": 30000,
+ "downscale": 2,
+ "init": "COLMAP SfM, >= 2 train obs",
+ "n_init_points": 18600,
+ "gsplat_version": "1.5.3",
+ "seed": 0
+}

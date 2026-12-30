@@ -1,0 +1,33 @@
+{
+ "threshold_m": 0.05,
+ "filter": {
+  "n_gaussians": 1625090,
+  "removed_low_opacity": 490450,
+  "removed_by_floater_filter_total": 491049,
+  "needles": 7891,
+  "needles_surviving_floater_filter": 7020,
+  "kept": 1127021,
+  "kept_frac": 0.6935129746660185
+ },
+ "n_surface_points": 1399905,
+ "surface": {
+  "accuracy_mean": 0.24919360141036714,
+  "accuracy_median": 0.06986388618735995,
+  "completeness_mean": 0.0356734184810277,
+  "completeness_median": 0.021630437225801824,
+  "precision": 0.4543008275561556,
+  "recall": 0.784465,
+  "f_score": 0.5753841295282002,
+  "threshold": 0.05
+ },
+ "all_gaussian_means_unfiltered": {
+  "accuracy_mean": 0.16829178840022316,
+  "accuracy_median": 0.03534615804175963,
+  "completeness_mean": 0.04777673886547025,
+  "completeness_median": 0.03135404289957385,
+  "precision": 0.5469081712397468,
+  "recall": 0.661095,
+  "f_score": 0.5986048150762405,
+  "threshold": 0.05
+ }
+}

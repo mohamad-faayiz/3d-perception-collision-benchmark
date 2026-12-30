@@ -1,0 +1,16 @@
+quantity,value
+PSNR (dB),18.314648355284742
+SSIM,0.8719174620267507
+LPIPS (VGG),0.4338104910141713
+Gaussians,1625090
+fit time (s),942.2223160266876
+peak GPU (MB),3336.14892578125
+model memory (MB),365.75435638427734
+C2 kept Gaussians,1127021
+C3 precision @ 0.05 m,0.4543008275561556
+C3 recall @ 0.05 m,0.784465
+C3 F-score,0.5753841295282002
+C3 accuracy median (m),0.06986388618735995
+C3 completeness median (m),0.021630437225801824
+
+# conditions,"seed=0, recon_threshold_m=0.05, robot_radius_m=0.15, NVIDIA GeForce RTX 4090, gsplat 1.5.3, 30000 iters, 960x720, scene 25aa952aa3"

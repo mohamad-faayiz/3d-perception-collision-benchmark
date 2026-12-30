@@ -1,0 +1,22 @@
+{
+ "miou_all_100": 0.20298763857432384,
+ "binary_task_iou": {
+  "floor": 0.9309728629819329,
+  "obstacle (not floor)": 0.9870505687041129
+ },
+ "binary_task_miou": 0.9590117158430229,
+ "subset_miou_10_most_frequent": 0.7001202116334929,
+ "subset_miou_rest_present": 0.15226472142406655,
+ "10_most_frequent": [
+  "wall",
+  "ceiling",
+  "floor",
+  "ceiling lamp",
+  "chair",
+  "table",
+  "door",
+  "curtain",
+  "blinds",
+  "cabinet"
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "fidelity_f_score_at_5cm": {
+  "segmentation": {
+   "f_score": 0.9484400183953277,
+   "precision": 0.9397232619506648,
+   "recall": 0.95732,
+   "accuracy_median_m": 0.016521315733243024,
+   "completeness_median_m": 0.006942550953177633,
+   "n_points": 1001597
+  },
+  "3dgs": {
+   "f_score": 0.5753841295282002,
+   "precision": 0.4543008275561556,
+   "recall": 0.784465,
+   "accuracy_median_m": 0.06986384061018495,
+   "completeness_median_m": 0.021630453582810037,
+   "n_points": 1399905
+  },
+  "vggt": {
+   "f_score": 0.5626406495761054,
+   "precision": 0.62818,
+   "recall": 0.509485,
+   "accuracy_median_m": 0.03929277462005348,
+   "completeness_median_m": 0.04884206880530913,
+   "n_points": 2000000
+  },
+  "tsdf": {
+   "f_score": 0.8261873291988253,
+   "precision": 0.9209450925031577,
+   "recall": 0.74911,
+   "accuracy_median_m": 0.016046803229076593,
+   "completeness_median_m": 0.029519141202093223,
+   "n_points": 13459
+  }
+ },
+ "task_accuracy": {
+  "segmentation": 0.9175,
+  "3dgs": 0.5885,
+  "vggt": 0.7035,
+  "tsdf": 0.8595
+ },
+ "task_1_minus_fnr": {
+  "segmentation": 0.9954586739327884,
+  "3dgs": 0.96094459582198,
+  "vggt": 0.896457765667575,
+  "tsdf": 0.7901907356948229
+ },
+ "flips (a beats b on fidelity, loses on task)": {
+  "accuracy": [
+   [
+    "3dgs",
+    "vggt"
+   ]
+  ],
+  "1-FNR": [
+   [
+    "tsdf",
+    "3dgs"
+   ],
+   [
+    "tsdf",
+    "vggt"
+   ]
+  ]
+ },
+ "3dgs_false_alarm_diagnosis": {
+  "n_false_alarms_flying_def": 748,
+  "trigger_gaussian_dist_to_surface_m_quantiles_10_50_90": [
+   0.146471044421196,
+   0.25674372911453247,
+   0.49516105949878697
+  ],
+  "frac_triggers_more_than_r_from_surface": 0.8796791443850267,
+  "frac_kept_gaussians_more_than_10cm_from_surface": 0.40456655199858743,
+  "frac_kept_gaussians_more_than_r_from_surface": 0.36427537729997933
+ }
+}

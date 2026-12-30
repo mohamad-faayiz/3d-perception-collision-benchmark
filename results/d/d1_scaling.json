@@ -1,0 +1,32 @@
+[
+ {
+  "n_views": 8,
+  "wall_clock_s": 0.41362798801856115,
+  "peak_gpu_mb": 8632.26513671875,
+  "oom": false
+ },
+ {
+  "n_views": 16,
+  "wall_clock_s": 0.9059936300036497,
+  "peak_gpu_mb": 8949.7890625,
+  "oom": false
+ },
+ {
+  "n_views": 32,
+  "wall_clock_s": 3.6555567299947143,
+  "peak_gpu_mb": 9574.51611328125,
+  "oom": false
+ },
+ {
+  "n_views": 64,
+  "wall_clock_s": 9.764293590036687,
+  "peak_gpu_mb": 10870.22216796875,
+  "oom": false
+ },
+ {
+  "n_views": 128,
+  "wall_clock_s": 21.747746701992583,
+  "peak_gpu_mb": 15224.80517578125,
+  "oom": false
+ }
+]

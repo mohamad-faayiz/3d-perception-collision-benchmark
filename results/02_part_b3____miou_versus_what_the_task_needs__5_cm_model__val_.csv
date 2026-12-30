@@ -1,0 +1,8 @@
+quantity,IoU
+"mIoU, all 100 classes",0.20298763857432384
+"mIoU, 10 most frequent classes",0.7001202116334929
+"mIoU, remaining classes present",0.15226472142406655
+task IoU: floor,0.9309728629819329
+task IoU: obstacle (not floor),0.9870505687041129
+
+# conditions,"seed=0, recon_threshold_m=0.05, robot_radius_m=0.15, NVIDIA GeForce RTX 4090, 200 train / 20 val ScanNet++ scenes (lab1/splits)"

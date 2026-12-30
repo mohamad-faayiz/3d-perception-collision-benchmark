@@ -1,0 +1,20 @@
+{
+  "run_name": "lab1",
+  "seed": 0,
+  "notes": "",
+  "params": {
+    "recon_threshold_m": 0.05,
+    "robot_radius_m": 0.15
+  },
+  "results": {
+    "b_val_miou_5cm": 0.20298763857432384,
+    "c1_psnr": 18.314648355284742,
+    "d2_scale_factor": 1.3401206464040856
+  },
+  "hostname": "A0018013",
+  "python": "3.11.18",
+  "platform_": "Linux-6.8.0-151-generic-x86_64-with-glibc2.39",
+  "numpy": "1.26.4",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "git_commit": "539a1b0"
+}

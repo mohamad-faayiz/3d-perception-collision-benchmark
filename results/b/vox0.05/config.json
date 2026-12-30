@@ -1,0 +1,16 @@
+{
+ "data": "data/lab1",
+ "voxel": 0.05,
+ "epochs": 100,
+ "batch": 4,
+ "lr": 0.002,
+ "max_voxels": 150000,
+ "max_train": 0,
+ "workers": 8,
+ "seed": 0,
+ "out": "results/b",
+ "num_classes": 100,
+ "n_train": 200,
+ "n_val": 20,
+ "gpu": "NVIDIA GeForce RTX 4090"
+}
